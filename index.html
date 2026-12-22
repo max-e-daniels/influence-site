@@ -3,57 +3,149 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Influence</title>
-  <meta name="description" content="Influence builds playlists that trace an artist's musical influences, in YouTube Music, Apple Music or Spotify.">
+  <title>Influence: meet who made your idols</title>
+  <meta name="description" content="Pick an artist and hear their whole lineage: the music that shaped them, their own songs, and the artists they went on to inspire.">
+  <meta name="theme-color" content="#131028">
+  <link rel="canonical" href="https://influence-app.co/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://influence-app.co/">
+  <meta property="og:title" content="Meet who made your idols">
+  <meta property="og:description" content="Pick an artist and hear their whole lineage: the music that shaped them, their own songs, and the artists they went on to inspire.">
+  <meta property="og:image" content="https://influence-app.co/share.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.png">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/home.css">
 </head>
 <body>
-<main>
-  <section class="hero">
-    <img src="/logo.png" alt="Influence logo">
-    <h1>Influence</h1>
-    <p class="lede">Hear where your favourite music came from. Pick an artist and
-    Influence builds a playlist through the artists who shaped them, the artist
-    themselves, and the artists they went on to inspire.</p>
-    <!-- Download badges, once the app is live. Use the official artwork:
-         Apple: https://developer.apple.com/app-store/marketing/guidelines/ (SVG badge)
-         Google: https://play.google.com/intl/en_us/badges/
-    <p class="badges">
-      <a href="https://apps.apple.com/app/idXXXXXXXXXX"><img src="/app-store-badge.svg" alt="Download on the App Store" height="48"></a>
-      <a href="https://play.google.com/store/apps/details?id=com.influence.influence_app"><img src="/google-play-badge.png" alt="Get it on Google Play" height="48"></a>
-    </p>
-    -->
-  </section>
+<div class="page">
+  <main>
+    <div class="top">
+      <header class="intro">
+        <div class="brand"><img src="/logo.png" alt="">Influence</div>
+        <h1>Meet who made your idols</h1>
+        <p class="lede">Pick an artist. Influence builds you a playlist of the music that shaped them, their own songs, and the artists they went on to inspire, in the order it happened.</p>
+        <span class="store">Coming soon to the App Store</span>
+        <fieldset class="picker">
+          <legend>See an idol’s lineage</legend>
+          <div>
+            <label><input type="radio" name="idol" value="daft-punk" checked><span>Daft Punk</span></label>
+            <label><input type="radio" name="idol" value="beyonce"><span>Beyoncé</span></label>
+            <label><input type="radio" name="idol" value="the-beatles"><span>The Beatles</span></label>
+            <label><input type="radio" name="idol" value="nirvana"><span>Nirvana</span></label>
+            <label><input type="radio" name="idol" value="radiohead"><span>Radiohead</span></label>
+          </div>
+        </fieldset>
+      </header>
 
-  <div class="cards">
-    <div class="card">
-      <h2>Pick an artist</h2>
-      <p>Search for anyone, from Chuck Berry to Pierce the Veil.</p>
+      <div class="lineages">
+        <ol class="lineage" id="daft-punk" aria-label="Daft Punk’s lineage, oldest influences first">
+          <li class="roots" style="--i:0"><span class="name">Johann Sebastian Bach</span> <span class="year">1700s</span> <p class="note"><b>inspired Wendy Carlos</b> <span>Toccata and Fugue in D Minor</span></p></li>
+          <li class="roots" style="--i:1"><span class="name">James Brown</span> <span class="year">1965</span> <p class="note"><b>inspired George Clinton</b> <span>I Got You (I Feel Good)</span></p></li>
+          <li class="direct" style="--i:2"><span class="name">Wendy Carlos</span> <span class="year">1968</span> <p class="note"><b>inspired Daft Punk</b> <span>Switched-On Bach</span></p></li>
+          <li class="direct" style="--i:3"><span class="name">George Clinton</span> <span class="year">1975</span> <p class="note"><b>inspired Daft Punk</b> <span>Give Up the Funk</span></p></li>
+          <li class="direct" style="--i:4"><span class="name">Vangelis</span> <span class="year">1981</span> <p class="note"><b>inspired Daft Punk</b> <span>Chariots of Fire</span></p></li>
+          <li class="idol" style="--i:5"><span class="name">Daft Punk</span> <span class="year">2001</span> <p class="note"><span>Harder, Better, Faster, Stronger</span></p></li>
+          <li class="after" style="--i:6"><span class="name">Hot Chip</span> <span class="year">2006</span> <p class="note"><b>inspired by Daft Punk</b> <span>Over and Over</span></p></li>
+          <li class="after" style="--i:7"><span class="name">Justice</span> <span class="year">2007</span> <p class="note"><b>inspired by Daft Punk</b> <span>D.A.N.C.E.</span></p></li>
+          <li class="after" style="--i:8"><span class="name">Avicii</span> <span class="year">2013</span> <p class="note"><b>inspired by Daft Punk</b> <span>Wake Me Up</span></p></li>
+        </ol>
+        <ol class="lineage" id="beyonce" aria-label="Beyoncé’s lineage, oldest influences first" hidden>
+          <li class="roots" style="--i:0"><span class="name">Billie Holiday</span> <span class="year">1939</span> <p class="note"><b>inspired Diana Ross</b> <span>Strange Fruit</span></p></li>
+          <li class="roots" style="--i:1"><span class="name">Aretha Franklin</span> <span class="year">1967</span> <p class="note"><b>inspired Whitney Houston</b> <span>Respect</span></p></li>
+          <li class="direct" style="--i:2"><span class="name">Diana Ross</span> <span class="year">1970</span> <p class="note"><b>inspired Beyoncé</b> <span>Ain’t No Mountain High Enough</span></p></li>
+          <li class="direct" style="--i:3"><span class="name">Prince</span> <span class="year">1984</span> <p class="note"><b>inspired Beyoncé</b> <span>Purple Rain</span></p></li>
+          <li class="direct" style="--i:4"><span class="name">Whitney Houston</span> <span class="year">1992</span> <p class="note"><b>inspired Beyoncé</b> <span>I Will Always Love You</span></p></li>
+          <li class="idol" style="--i:5"><span class="name">Beyoncé</span> <span class="year">2003</span> <p class="note"><span>Crazy in Love</span></p></li>
+          <li class="after" style="--i:6"><span class="name">Rihanna</span> <span class="year">2007</span> <p class="note"><b>inspired by Beyoncé</b> <span>Umbrella</span></p></li>
+          <li class="after" style="--i:7"><span class="name">Lady Gaga</span> <span class="year">2008</span> <p class="note"><b>inspired by Beyoncé</b> <span>Just Dance</span></p></li>
+          <li class="after" style="--i:8"><span class="name">ROSALÍA</span> <span class="year">2018</span> <p class="note"><b>inspired by Beyoncé</b> <span>Malamente</span></p></li>
+        </ol>
+        <ol class="lineage" id="the-beatles" aria-label="The Beatles’s lineage, oldest influences first" hidden>
+          <li class="roots" style="--i:0"><span class="name">Louis Jordan</span> <span class="year">1946</span> <p class="note"><b>inspired Chuck Berry</b> <span>Choo Choo Ch’Boogie</span></p></li>
+          <li class="roots" style="--i:1"><span class="name">Hank Williams</span> <span class="year">1953</span> <p class="note"><b>inspired The Everly Brothers</b> <span>Your Cheatin’ Heart</span></p></li>
+          <li class="direct" style="--i:2"><span class="name">Elvis Presley</span> <span class="year">1956</span> <p class="note"><b>inspired The Beatles</b> <span>Hound Dog</span></p></li>
+          <li class="direct" style="--i:3"><span class="name">The Everly Brothers</span> <span class="year">1957</span> <p class="note"><b>inspired The Beatles</b> <span>Bye Bye Love</span></p></li>
+          <li class="direct" style="--i:4"><span class="name">Chuck Berry</span> <span class="year">1958</span> <p class="note"><b>inspired The Beatles</b> <span>Johnny B. Goode</span></p></li>
+          <li class="idol" style="--i:5"><span class="name">The Beatles</span> <span class="year">1968</span> <p class="note"><span>Hey Jude</span></p></li>
+          <li class="after" style="--i:6"><span class="name">Big Star</span> <span class="year">1972</span> <p class="note"><b>inspired by The Beatles</b> <span>Thirteen</span></p></li>
+          <li class="after" style="--i:7"><span class="name">ABBA</span> <span class="year">1976</span> <p class="note"><b>inspired by The Beatles</b> <span>Dancing Queen</span></p></li>
+          <li class="after" style="--i:8"><span class="name">Billie Eilish</span> <span class="year">2019</span> <p class="note"><b>inspired by The Beatles</b> <span>Bad Guy</span></p></li>
+        </ol>
+        <ol class="lineage" id="nirvana" aria-label="Nirvana’s lineage, oldest influences first" hidden>
+          <li class="roots" style="--i:0"><span class="name">Muddy Waters</span> <span class="year">1954</span> <p class="note"><b>inspired Led Zeppelin</b> <span>Hoochie Coochie Man</span></p></li>
+          <li class="roots" style="--i:1"><span class="name">The Beatles</span> <span class="year">1968</span> <p class="note"><b>inspired Black Sabbath</b> <span>Hey Jude</span></p></li>
+          <li class="direct" style="--i:2"><span class="name">Black Sabbath</span> <span class="year">1970</span> <p class="note"><b>inspired Nirvana</b> <span>Paranoid</span></p></li>
+          <li class="direct" style="--i:3"><span class="name">Led Zeppelin</span> <span class="year">1971</span> <p class="note"><b>inspired Nirvana</b> <span>Stairway to Heaven</span></p></li>
+          <li class="direct" style="--i:4"><span class="name">Pixies</span> <span class="year">1988</span> <p class="note"><b>inspired Nirvana</b> <span>Where Is My Mind?</span></p></li>
+          <li class="idol" style="--i:5"><span class="name">Nirvana</span> <span class="year">1991</span> <p class="note"><span>Smells Like Teen Spirit</span></p></li>
+          <li class="after" style="--i:6"><span class="name">Foo Fighters</span> <span class="year">1997</span> <p class="note"><b>inspired by Nirvana</b> <span>Everlong</span></p></li>
+          <li class="after" style="--i:7"><span class="name">Linkin Park</span> <span class="year">2000</span> <p class="note"><b>inspired by Nirvana</b> <span>In the End</span></p></li>
+          <li class="after" style="--i:8"><span class="name">Courtney Barnett</span> <span class="year">2013</span> <p class="note"><b>inspired by Nirvana</b> <span>Avant Gardener</span></p></li>
+        </ol>
+        <ol class="lineage" id="radiohead" aria-label="Radiohead’s lineage, oldest influences first" hidden>
+          <li class="roots" style="--i:0"><span class="name">The Velvet Underground</span> <span class="year">1970</span> <p class="note"><b>inspired Joy Division</b> <span>Sweet Jane</span></p></li>
+          <li class="roots" style="--i:1"><span class="name">Kraftwerk</span> <span class="year">1974</span> <p class="note"><b>inspired Joy Division</b> <span>Autobahn</span></p></li>
+          <li class="direct" style="--i:2"><span class="name">Queen</span> <span class="year">1975</span> <p class="note"><b>inspired Radiohead</b> <span>Bohemian Rhapsody</span></p></li>
+          <li class="direct" style="--i:3"><span class="name">Joy Division</span> <span class="year">1980</span> <p class="note"><b>inspired Radiohead</b> <span>Love Will Tear Us Apart</span></p></li>
+          <li class="direct" style="--i:4"><span class="name">Pixies</span> <span class="year">1988</span> <p class="note"><b>inspired Radiohead</b> <span>Where Is My Mind?</span></p></li>
+          <li class="idol" style="--i:5"><span class="name">Radiohead</span> <span class="year">1997</span> <p class="note"><span>Paranoid Android</span></p></li>
+          <li class="after" style="--i:6"><span class="name">Arcade Fire</span> <span class="year">2004</span> <p class="note"><b>inspired by Radiohead</b> <span>Wake Up</span></p></li>
+          <li class="after" style="--i:7"><span class="name">Muse</span> <span class="year">2006</span> <p class="note"><b>inspired by Radiohead</b> <span>Supermassive Black Hole</span></p></li>
+          <li class="after" style="--i:8"><span class="name">Foals</span> <span class="year">2013</span> <p class="note"><b>inspired by Radiohead</b> <span>My Number</span></p></li>
+        </ol>
+        <section class="yours">
+          <h2>So who made yours?</h2>
+          <span class="store">Coming soon to the App Store</span>
+        </section>
+      </div>
     </div>
-    <div class="card">
-      <h2>Follow the lineage</h2>
-      <p>Songs are ordered by year, from the oldest influences to today.</p>
-    </div>
-    <div class="card">
-      <h2>Listen where you already do</h2>
-      <p>The playlist is saved to YouTube Music or Apple Music, or opened song by song in Spotify.</p>
-    </div>
-  </div>
 
-  <h2>How it uses your account</h2>
-  <p>When you sign in with YouTube Music or Apple Music, Influence asks for
-  permission to create playlists in your account, and uses it only to save the
-  playlists you ask it to make. It never deletes or edits your existing
-  playlists. With Spotify, Influence uses no Spotify account access at all: you
-  sign in with Apple or Google, and each song opens in the Spotify app.
-  The <a href="/privacy">privacy policy</a> explains what is stored and how to
-  delete it.</p>
-</main>
-<footer>
-  <a href="/privacy">Privacy Policy</a>
-  <a href="/terms">Terms of Service</a>
-  <a href="mailto:max.daniels2108@gmail.com">Contact</a>
-</footer>
+    <div class="details">
+      <section>
+        <h2>Where you can listen</h2>
+        <dl>
+          <div><dt>Apple Music</dt><dd>Save the playlist to your library.</dd></div>
+          <div><dt>YouTube Music</dt><dd>Save the playlist to your account.</dd></div>
+          <div><dt>Spotify</dt><dd>Open the playlist song by song from Influence.</dd></div>
+        </dl>
+      </section>
+      <!-- Google's sign-in review reads this section: keep it, and the privacy link. -->
+      <section>
+        <h2>How it uses your account</h2>
+        <p>When you sign in with YouTube Music or Apple Music, Influence asks for permission to create playlists in your account, and uses it only to save the playlists you ask it to make. It never deletes or edits your existing playlists. With Spotify, Influence uses no Spotify account access at all: you sign in with Apple or Google, and each song opens in the Spotify app. The <a href="/privacy">privacy policy</a> explains what is stored and how to delete it.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <a href="/privacy">Privacy policy</a>
+    <a href="/terms">Terms of service</a>
+    <a href="mailto:max.daniels2108@gmail.com">Contact</a>
+  </footer>
+</div>
+<script>
+  // When the app is in the store, paste its link here. Both "Coming soon"
+  // lines then become buttons.
+  const APP_STORE_URL = "";
+
+  if (APP_STORE_URL) {
+    for (const line of document.querySelectorAll(".store")) {
+      const link = document.createElement("a");
+      link.className = "store";
+      link.href = APP_STORE_URL;
+      link.textContent = "Get Influence on the App Store";
+      line.replaceWith(link);
+    }
+  }
+
+  const show = (id) => {
+    for (const list of document.querySelectorAll(".lineage")) list.hidden = list.id !== id;
+  };
+  const picker = document.querySelector(".picker");
+  picker.addEventListener("change", (event) => show(event.target.value));
+  // Browsers restore the chosen radio on reload; match the lineage to it.
+  show(picker.querySelector(":checked").value);
+</script>
 </body>
 </html>
